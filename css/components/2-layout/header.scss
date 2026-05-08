@@ -1,0 +1,129 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-lang {
+      position: fixed;
+      top: 75px;
+      left: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      a {
+        font-family: $monoExpanded;
+        font-weight: 500;
+        font-size: 21px;
+        line-height: 100%;
+        color: $primary;
+        &:hover {
+          color: $black;
+          opacity: 1;
+        }
+      }
+      hr {
+        width: 45px;
+        height: 3px;
+        background-color: $black;
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  }
+}
+// 1520px
+@mixin header-xxxxxlg-xxxxxxlg {
+  .header {
+    &.sticky {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      animation-name: sticky;
+      animation-duration: 0.4s;
+      background-color: $main;
+      box-shadow: 0px 4px 4px 0px #00000021;
+      .header {
+        &__inner {
+          padding: 25px 0;
+        }
+      }
+    }
+    &__inner {
+      padding: 40px 0;
+      &-lang {
+        position: static;
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &__inner {
+      padding: 35px 0;
+      &-lang {
+        a {
+          font-size: 16px;
+        }
+        hr {
+          height: 2px;
+          width: 38px;
+          margin: 6px 0;
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin header-md-lg {
+  .header {
+    .auto__container {
+      padding: 0 45px;
+    }
+    &__inner {
+      padding: 44px 0;
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          padding: 20px 0
+          ;
+        }
+      }
+    }
+    &__inner {
+      &-lang {
+        a {
+          font-size: 13px;
+        }
+        hr {
+          height: 2px;
+          width: 30px;
+          margin: 4px 0;
+        }
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

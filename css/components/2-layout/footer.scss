@@ -1,0 +1,62 @@
+.footer {
+  border-top: 5px solid $primary;
+  padding: 35px 0;
+  &__inner {
+    display: flex;
+    align-items: center;
+    a,
+    button {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 150%;
+      color: $primary;
+      margin-right: 90px;
+      background-color: transparent;
+      cursor: pointer;
+      transition: 0.3s ease;
+      &:hover {
+        opacity: 1;
+        color: $black;
+      }
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 750px
+@mixin footer-sm-md {
+  .footer {
+    padding: 28px 0;
+    &__inner {
+      a,
+      button {
+        margin-right: 60px;
+      }
+    }
+  }
+}
+// 650px
+@mixin footer-sm-md-extra {
+  .footer {
+  }
+}
+// 540px
+@mixin footer-xsm-sm {
+  .footer {
+    padding: 20px 0;
+    &__inner {
+      justify-content: space-between;
+      a,
+      button {
+        font-size: 12px;
+        margin-right: 20px;
+      }
+    }
+  }
+}
+// 390px
+@mixin footer-xxxsm-xxsm {
+  .footer {
+  }
+}

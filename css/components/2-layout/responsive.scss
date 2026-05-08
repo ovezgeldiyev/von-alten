@@ -1,0 +1,118 @@
+// 1520px
+@include xxxxxlg-xxxxxxlg {
+  .anchor {
+    position: relative;
+    top: -111px;
+  }
+  @include header-xxxxxlg-xxxxxxlg;
+  @include nav-xxxxxlg-xxxxxxlg;
+  @include hero-xxxxxlg-xxxxxxlg;
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+  @include invest-xxxlg-xxxxlg;
+  @include terms-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h2 {
+    font-size: 25px;
+    line-height: 130%;
+  }
+  h6 {
+    font-size: 17px;
+    &.ex {
+      font-size: 18px;
+    }
+  }
+  body {
+    font-size: 18px;
+    line-height: 144%;
+  }
+  .anchor {
+    top: -96px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include invest-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include terms-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h2 {
+    font-size: 21px;
+  }
+  h6 {
+    font-size: 14px;
+    &.ex {
+      font-size: 16px;
+    }
+  }
+  body {
+    font-size: 16px;
+  }
+  @include header-md-lg;
+  @include hero-md-lg;
+  @include invest-md-lg;
+  @include contact-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  @include hero-sm-md;
+  @include invest-sm-md;
+  @include contact-sm-md;
+  @include terms-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .anchor {
+    top: -76px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include banner-xsm-sm;
+  @include contact-xsm-sm;
+  @include terms-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  .auto__container {
+    padding: 0 15px;
+  }
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}
